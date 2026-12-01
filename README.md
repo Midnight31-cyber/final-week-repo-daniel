@@ -17,3 +17,12 @@ what i did today was build a little in unity. i also helped my team when they ne
 Next: i will help my team build the app throughout the weeks
 
 Blocker: me being home due to the storm and not being caught in rain
+
+
+
+i worked on checking the output. I also helped my team resolve a issue that they were struggling on. i helped communicate with them so that we can get the painting done and the texture work.
+
+Next: i will let the builder about the output and let them know the state of the game and tell them if there's any bugs or glitches.
+
+Blocker: nothing today i had music playing a let my thoughts be out and about.
+
