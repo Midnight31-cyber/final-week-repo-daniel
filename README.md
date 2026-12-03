@@ -26,3 +26,14 @@ Next: i will let the builder about the output and let them know the state of the
 
 Blocker: nothing today i had music playing a let my thoughts be out and about.
 
+
+
+what i did today was help my team color in the picture. i also helped them understand different websites. lastly i helped are builder with adding the images into there project and made it easy for them to name and insert them into the code
+
+Next: i will help them build the code and fix the code if needed
+
+Blocker: none today had music and my thoughts
+
+
+
+
